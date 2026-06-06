@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>palindrome</title>  
+    </head>
+   <body>
+    <h2>palindrome app</h2>
+    <script>
+        function palindrome(a){
+            var input=a.replace(/[^A-Z0-9]/ig, "").toLowerCase();
+            var reverseinput=input.split('').reverse().join(''); 
+            if(input==reverseinput){
+                document.write("this is a palindrome value")
+            }
+            else{
+                document.write("this is not a palindrome value")
+            }
+            
+        }
+        palindrome("Jad")
+    </script>
+   </body>
+
+</html>
